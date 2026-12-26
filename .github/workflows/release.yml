@@ -89,7 +89,7 @@ jobs:
             fi
             apt-get install -y -qq /debs/glow_*_${{ matrix.arch }}.deb >/dev/null
             [ "$(dpkg-query -W -f "\${Architecture}" glow)" = "${{ matrix.arch }}" ]
-            dpkg-query -W -f "\${Version}" glow | grep -q "~griffo$"
+            dpkg-query -W -f "\${Version}" glow | grep -q "~gaofn$"
             glow --version | grep -q "^glow version ${{ inputs.glow_version }} "
             dpkg -L glow | grep -qx /usr/share/man/man1/glow.1.gz   # Ubuntu images path-exclude man pages
             test -f /usr/share/bash-completion/completions/glow

@@ -1,5 +1,7 @@
 # glow
 
+> Fork of [dariogriffo/glow-debian](https://github.com/dariogriffo/glow-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Render Markdown on the command line, with pizzazz.**
 
 ```sh

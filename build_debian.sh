@@ -7,7 +7,7 @@
 # nests everything in glow_<ver>_Linux_<arch>/ and ships the man page and the
 # bash/fish/zsh completions next to the binary.
 #
-# Produces: glow_<ver>-<build>~griffo_<arch>.deb
+# Produces: glow_<ver>-<build>~gaofn_<arch>.deb
 #
 # Usage: ./build_debian.sh <glow_version> <build_version> [amd64|arm64|i386|armhf|all]
 set -euo pipefail
@@ -58,8 +58,8 @@ build_architecture() {
         fi
     done
 
-    # One package for every suite; ~griffo keeps it below a distro's own build.
-    FULL_VERSION="${glow_VERSION}-${BUILD_VERSION}~griffo_${build_arch}"
+    # One package for every suite; ~gaofn keeps it below a distro's own build.
+    FULL_VERSION="${glow_VERSION}-${BUILD_VERSION}~gaofn_${build_arch}"
     echo "  Building $FULL_VERSION"
 
     docker build . -t "glow-$build_arch" \
